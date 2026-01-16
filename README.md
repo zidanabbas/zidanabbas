@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Zidane Abbas 👋</h1>
-<p align="center">💻 Junior Front-End Developer | 🎓 Fresh Graduate | 💡 Passionate about Web UI/UX</p>
+<p align="center">💻 Frontend Developer</p>
 
 ---
 
 ## 🚀 About Me
 
-Hello! I'm **Zidane Abbas**, a passionate Front-End Developer from Indonesia 🇮🇩.  
+Hello! I'm **Zidane Abbas**, a passionate Frontend Developer from Indonesia 🇮🇩.  
 I'm focused on building responsive, accessible, and performance-oriented websites using modern JavaScript frameworks.
 
 ### 🌱 Current Focus
