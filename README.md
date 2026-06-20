@@ -1,23 +1,23 @@
 <h1 align="center">Hi, I'm Zidane Abbas 👋</h1>
-<p align="center">💻 Frontend Developer</p>
+<p align="center">💻 Fullstack Developer</p>
 
 ---
 
-## 🚀 About Me
+## About Me
 
 Hello! I'm **Zidane Abbas**, a passionate Frontend Developer from Indonesia 🇮🇩.  
 I'm focused on building responsive, accessible, and performance-oriented websites using modern JavaScript frameworks.
 
-### 🌱 Current Focus
-- ⚛️ React.js & Next.js (App Router)
-- 🎨 Tailwind CSS + Bootstrap
-- 🌐 REST API Integration (Express.js)
-- 🧩 Reusable Components & Clean Architecture
-- 🗃️ Database interaction using Prisma + PostgreSQL
+### Current Focus
+- React.js & Next.js (App Router)
+- Tailwind CSS + Bootstrap
+- REST API Integration (Express.js)
+- Reusable Components & Clean Architecture
+- Database interaction using Prisma + PostgreSQL
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Category     | Technologies |
 | ------------ | ------------ |
@@ -29,7 +29,7 @@ I'm focused on building responsive, accessible, and performance-oriented website
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zidanabbas&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
@@ -38,7 +38,7 @@ I'm focused on building responsive, accessible, and performance-oriented website
 
 ---
 
-## 🔗 Let's Connect
+## Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/zidane-abbas">
@@ -57,6 +57,6 @@ I'm focused on building responsive, accessible, and performance-oriented website
 
 ---
 
-## ✨ Quote
+## Quote
 > _"Code is not just about functionality — it’s about the **experience**."_  
 > — Zidane Abbas
