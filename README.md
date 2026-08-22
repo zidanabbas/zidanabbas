@@ -24,7 +24,7 @@ Focused on clean architecture, exceptional user experience, and continuous learn
 
 ---
 
-# 👨‍💻 About Me
+# About Me
 
 I'm a **Fullstack JavaScript Developer** passionate about building scalable web applications from frontend to backend.
 
@@ -39,22 +39,23 @@ I enjoy transforming ideas into digital products with a strong focus on:
 
 ---
 
-# 🚀 Currently Working With
+# Currently Working With
 
-- ⚛️ React.js
-- ▲ Next.js (App Router)
-- 🟦 TypeScript
-- 🎨 Tailwind CSS
-- ⚡ Node.js & Express.js
-- 🗄️ Prisma ORM
-- 🐘 PostgreSQL & MySQL
-- 🔄 TanStack Query
-- 📦 Zustand
-- 🐳 Docker
+- React.js
+- Next.js (App Router)
+- Nest.js
+- TypeScript
+- Tailwind CSS
+- Node.js & Express.js
+- Prisma ORM
+- PostgreSQL & MySQL
+- TanStack Query
+- Zustand
+- Docker
 
 ---
 
-# 🛠 Tech Stack
+# Tech Stack
 
 ### Languages
 
@@ -88,20 +89,20 @@ I enjoy transforming ideas into digital products with a strong focus on:
 
 ---
 
-# 🌟 What I Build
+# What I Build
 
-- 📊 Business Dashboard
-- 📈 Analytics Dashboard
-- 🛒 E-Commerce Platform
-- 🚀 SaaS Applications
-- 💼 Internal Management System
-- 🔐 Authentication & Authorization
-- 🌐 REST API Services
-- 📱 Responsive Websites
+- Business Dashboard
+- Analytics Dashboard
+- E-Commerce Platform
+- SaaS Applications
+- Internal Management System
+- Authentication & Authorization
+- REST API Services
+- Responsive Websites
 
 ---
 
-# 📊 GitHub Statistics
+# GitHub Statistics
 
 <p align="center">
 
@@ -125,7 +126,7 @@ I enjoy transforming ideas into digital products with a strong focus on:
 
 ---
 
-# 🏆 GitHub Trophies
+# GitHub Trophies
 
 <p align="center">
 
@@ -135,7 +136,7 @@ I enjoy transforming ideas into digital products with a strong focus on:
 
 ---
 
-# 📚 Currently Learning
+# Currently Learning
 
 - Advanced TypeScript
 - React Performance Optimization
@@ -149,18 +150,18 @@ I enjoy transforming ideas into digital products with a strong focus on:
 
 ---
 
-# 🎯 2026 Goals
+# 2026 Goals
 
-- 🚀 Become a Senior Fullstack Developer
-- 🏗️ Master Software Architecture
-- 🧠 Master System Design
-- 🌍 Contribute to Open Source
-- 📦 Build Production-Ready SaaS Products
-- ✨ Improve UI/UX Design Skills
+- Become a Senior Fullstack Developer
+- Master Software Architecture
+- Master System Design
+- Contribute to Open Source
+- Build Production-Ready SaaS Products
+- Improve UI/UX Design Skills
 
 ---
 
-# 🤝 Connect With Me
+# Connect With Me
 
 <p align="center">
 
@@ -184,7 +185,7 @@ I enjoy transforming ideas into digital products with a strong focus on:
 
 ---
 
-# 💬 Favorite Quote
+# Favorite Quote
 
 > *"Great software isn't just about making things work. It's about creating solutions that are scalable, maintainable, and enjoyable to use."*
 
@@ -192,7 +193,7 @@ I enjoy transforming ideas into digital products with a strong focus on:
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+### Thanks for visiting my profile!
 
 **Let's build something amazing together 🚀**
 
