@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Zidane Abbas</h1>
+<h1 align="center">Hi, I'm Zidane Abbas</h1>
 
 <h3 align="center">
 Fullstack JavaScript Developer from Indonesia 🇮🇩
@@ -12,7 +12,7 @@ Focused on clean architecture, exceptional user experience, and continuous learn
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Fullstack+JavaScript+Developer;React+%7C+Next.js+%7C+Node.js;Building+Scalable+Web+Applications;Always+Learning+New+Technologies" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Fullstack+JavaScript+Developer;React+%7C+Next.js+%7C+NestJS;Building+Scalable+Web+Applications;Always+Learning+New+Technologies" />
   </a>
 </p>
 
@@ -28,30 +28,30 @@ Focused on clean architecture, exceptional user experience, and continuous learn
 
 I'm a **Fullstack JavaScript Developer** passionate about building scalable web applications from frontend to backend.
 
-I enjoy transforming ideas into digital products with a strong focus on:
+I enjoy transforming ideas into production-ready digital products with a strong focus on:
 
-- Performance Optimization
-- Clean Architecture
-- Responsive & Accessible UI
-- Reusable Components
-- REST API Development
-- Continuous Improvement
+* Clean & Maintainable Code
+* Scalable Software Architecture
+* Performance Optimization
+* Responsive & Accessible UI
+* Reusable Components
+* RESTful API Development
+* Database Design & Optimization
+* Authentication & Authorization
+* Continuous Learning & Improvement
 
 ---
 
 # Currently Working With
 
-- React.js
-- Next.js (App Router)
-- Nest.js
-- TypeScript
-- Tailwind CSS
-- Node.js & Express.js
-- Prisma ORM
-- PostgreSQL & MySQL
-- TanStack Query
-- Zustand
-- Docker
+* **Frontend:** React.js, Next.js, TypeScript, Tailwind CSS
+* **Backend:** Node.js, NestJS, Express.js
+* **API:** REST API, HTTP, JWT, Swagger / OpenAPI
+* **Database:** PostgreSQL, MySQL
+* **ORM:** Prisma
+* **State Management:** Zustand, TanStack Query
+* **DevOps:** Docker, CI/CD
+* **Tools:** Git, GitHub, Postman, Figma
 
 ---
 
@@ -72,33 +72,54 @@ I enjoy transforming ideas into digital products with a strong focus on:
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" />
 </p>
 
-### Database
+### Database & ORM
 
 <p>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" />
 </p>
 
-### Tools
+### DevOps & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,postman,docker,npm" />
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,figma,vercel,postman,npm" />
 </p>
 
 ---
 
 # What I Build
 
-- Business Dashboard
-- Analytics Dashboard
-- E-Commerce Platform
-- SaaS Applications
-- Internal Management System
-- Authentication & Authorization
-- REST API Services
-- Responsive Websites
+* E-Commerce Platforms
+* Business & Analytics Dashboards
+* SaaS Applications
+* Internal Management Systems
+* Authentication & Authorization Systems
+* RESTful APIs
+* Payment & Transaction Systems
+* Responsive Web Applications
+* High-Performance Frontend Applications
+
+---
+
+# Architecture & Development
+
+I enjoy working with modern software engineering practices, including:
+
+* Feature-Based Architecture
+* Modular Backend Architecture
+* RESTful API Design
+* Clean Code Principles
+* SOLID Principles
+* Database Modeling
+* Authentication & RBAC
+* API Versioning
+* DTO & Validation
+* Error Handling
+* API Documentation with Swagger
+* Caching & Performance Optimization
+* CI/CD & Containerization
 
 ---
 
@@ -138,26 +159,33 @@ I enjoy transforming ideas into digital products with a strong focus on:
 
 # Currently Learning
 
-- Advanced TypeScript
-- React Performance Optimization
-- Next.js Architecture
-- System Design
-- Software Architecture
-- Docker & Containerization
-- CI/CD Pipeline
-- Design Patterns
-- Clean Code
+* Advanced TypeScript
+* Advanced React Patterns
+* React Performance Optimization
+* Next.js Architecture
+* NestJS Architecture
+* Prisma & Advanced Database Design
+* PostgreSQL Query Optimization
+* System Design
+* Software Architecture
+* Design Patterns
+* Clean Architecture
+* Docker & Containerization
+* CI/CD Pipeline
+* Testing & Test-Driven Development
 
 ---
 
 # 2026 Goals
 
-- Become a Senior Fullstack Developer
-- Master Software Architecture
-- Master System Design
-- Contribute to Open Source
-- Build Production-Ready SaaS Products
-- Improve UI/UX Design Skills
+* Become a **Senior Fullstack Developer**
+* Master **Software Architecture**
+* Master **System Design**
+* Build Production-Ready SaaS Products
+* Improve Backend & Database Engineering Skills
+* Contribute to Open Source
+* Build Scalable & Maintainable Applications
+* Improve UI/UX Design Skills
 
 ---
 
