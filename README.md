@@ -64,7 +64,7 @@ I enjoy transforming ideas into production-ready digital products with a strong 
 
 ## Featured Projects
 
-Most of the source code is private, but you can visit the live websites.
+Most of the source code is private, but you can visit the live websites below.
 
 <table>
 <tr>
@@ -96,6 +96,22 @@ Most of the source code is private, but you can visit the live websites.
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
 <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" /></p>
 <p><a href="https://helloarunika.web.id"><b>Visit website →</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="1000">
+<h3>Koto</h3>
+<p><i>Japanese learning and JLPT practice platform (in development)</i></p>
+<ul>
+<li>Kana, kanji, vocabulary, and grammar lessons with spaced review and a study roadmap</li>
+<li>JLPT practice exam flow, with a Go and PostgreSQL backend in progress</li>
+</ul>
+<p><img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /></p>
+<p><a href="https://www.kotonihongo.web.id"><b>Visit website →</b></a></p>
 </td>
 </tr>
 <tr>
@@ -279,6 +295,7 @@ I enjoy working with modern software engineering practices, including:
 * React Performance Optimization
 * Next.js Architecture
 * NestJS Architecture
+* Go Backend Development
 * Prisma & Advanced Database Design
 * PostgreSQL Query Optimization
 * System Design
