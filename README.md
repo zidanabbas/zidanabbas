@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Zidane Abbas</h1>
 
 <h3 align="center">
-Fullstack JavaScript Developer from Indonesia 🇮🇩
+Full-Stack Developer from Indonesia
 </h3>
 
 <p align="center">
@@ -12,7 +12,7 @@ Focused on clean architecture, exceptional user experience, and continuous learn
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Fullstack+JavaScript+Developer;React+%7C+Next.js+%7C+NestJS;Building+Scalable+Web+Applications;Always+Learning+New+Technologies" />
+    <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;React+%7C+Next.js+%7C+NestJS;Building+Scalable+Web+Applications;Always+Learning+New+Technologies" />
   </a>
 </p>
 
@@ -46,19 +46,9 @@ Focused on clean architecture, exceptional user experience, and continuous learn
 
 ## About Me
 
-I'm a **Fullstack JavaScript Developer** passionate about building scalable web applications from frontend to backend.
+I'm a **Full-Stack Developer** who builds complete features, from React and Next.js interfaces to Node.js and NestJS APIs, databases, payments, tests, and deployment.
 
-I enjoy transforming ideas into production-ready digital products with a strong focus on:
-
-* Clean & Maintainable Code
-* Scalable Software Architecture
-* Performance Optimization
-* Responsive & Accessible UI
-* Reusable Components
-* RESTful API Development
-* Database Design & Optimization
-* Authentication & Authorization
-* Continuous Learning & Improvement
+I currently work on a live e-commerce store and an internal ERP with 40+ active users. Outside of that, I build my own products, including Arunika and Koto, and I use AI tools such as Claude Code in my daily development.
 
 ---
 
@@ -71,9 +61,16 @@ Most of the source code is private, but you can visit the live websites below.
 <td width="1000">
 <h3>XIONCO Shop</h3>
 <p><i>E-commerce storefront and API</i></p>
+<p><img alt="XIONCO Shop mobile homepage" src="readme-images/xionco-shop.png" width="240" /></p>
+<p>A mobile-first online store for XIONCO furniture. Customers can browse products, combine vouchers, pay online, and follow their orders. I am the main contributor to the storefront, with 66% of commits across 21 releases.</p>
+<p><b>Features</b></p>
 <ul>
-<li>Main contributor: 66% of commits across 21 releases</li>
-<li>Catalog, cart, multi-voucher checkout, and Midtrans payment</li>
+<li>Product catalog, cart, and multi-voucher checkout</li>
+<li>Midtrans payment and invoices</li>
+<li>Flash sales with quota limits</li>
+<li>OTP registration and secure HttpOnly cookie sessions</li>
+<li>Dynamic sitemap and image optimization for SEO</li>
+<li>REST API documented with Swagger</li>
 </ul>
 <p><img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
 <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -87,9 +84,15 @@ Most of the source code is private, but you can visit the live websites below.
 <td width="1000">
 <h3>Arunika</h3>
 <p><i>Multi-tenant digital invitation SaaS</i></p>
+<p><img alt="Arunika homepage" src="readme-images/arunika.png" width="700" /></p>
+<p>A platform for creating and sharing digital invitations. Each customer manages their own invitation and guests in a separate, isolated space. I built the full platform independently.</p>
+<p><b>Features</b></p>
 <ul>
-<li>Built the full platform independently</li>
-<li>Online payments, invitation builder, and QR guest check-in</li>
+<li>Invitation builder with autosave</li>
+<li>Midtrans and QRIS payments</li>
+<li>QR code guest check-in</li>
+<li>Tenant isolation, so customer data stays separate</li>
+<li>Companion Flutter WebView app with native sharing</li>
 </ul>
 <p><img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -102,9 +105,16 @@ Most of the source code is private, but you can visit the live websites below.
 <td width="1000">
 <h3>Koto</h3>
 <p><i>Japanese learning and JLPT practice platform (in development)</i></p>
+<p><img alt="Koto homepage" src="readme-images/koto.png" width="700" /></p>
+<p>A website that helps Indonesian speakers learn Japanese and prepare for the JLPT. Learners follow a study plan, review what they have learned, and try practice exams. It is still in development, so some features are not available online yet.</p>
+<p><b>Features</b></p>
 <ul>
-<li>Kana, kanji, vocabulary, and grammar lessons with spaced review and a study roadmap</li>
-<li>JLPT practice exam flow, with a Go and PostgreSQL backend in progress</li>
+<li>Kana, kanji, vocabulary, and grammar lessons</li>
+<li>Kanji stroke animations and furigana</li>
+<li>Spaced review and a personal study roadmap</li>
+<li>Placement test</li>
+<li>Timed practice exams for JLPT N5 and JFT-Basic</li>
+<li>Go and PostgreSQL backend in progress</li>
 </ul>
 <p><img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -118,9 +128,15 @@ Most of the source code is private, but you can visit the live websites below.
 <td width="1000">
 <h3>Sofwan Amin</h3>
 <p><i>Official website and CMS for a content creator</i></p>
+<p><img alt="Sofwan Amin homepage" src="readme-images/sofwan-amin.png" width="700" /></p>
+<p>The official website of a content creator, with a CMS that lets the team publish and manage content without touching code. It scored 100 for Lighthouse SEO on all 7 tested pages.</p>
+<p><b>Features</b></p>
 <ul>
-<li>27 admin pages, rich text editor, and YouTube sync</li>
-<li>Lighthouse SEO score of 100 on all 7 tested pages</li>
+<li>CMS with 27 admin pages</li>
+<li>Rich text editor for articles</li>
+<li>Comment moderation</li>
+<li>YouTube video sync</li>
+<li>Unit, integration, and end-to-end tests</li>
 </ul>
 <p><img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -133,9 +149,15 @@ Most of the source code is private, but you can visit the live websites below.
 <td width="1000">
 <h3>Ceremai</h3>
 <p><i>Multi-tenant POS and ERP platform</i></p>
+<p><img alt="Ceremai homepage" src="readme-images/ceremai.png" width="700" /></p>
+<p>A point-of-sale and ERP platform for multiple businesses. Each business can register, set up its products, and choose a subscription plan. I work on this platform as a project-based developer. These are the parts I worked on.</p>
+<p><b>Features</b></p>
 <ul>
-<li>Tenant onboarding with OTP and Excel product import</li>
-<li>Subscription billing with trials, renewals, and quotas</li>
+<li>Business onboarding with WhatsApp and SMS OTP</li>
+<li>Product import from Excel</li>
+<li>AI menu reading from photos</li>
+<li>Subscription billing with trials, renewals, and usage quotas</li>
+<li>Service catalog</li>
 </ul>
 <p><img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
 <img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
@@ -148,9 +170,15 @@ Most of the source code is private, but you can visit the live websites below.
 <td width="1000">
 <h3>HIG System</h3>
 <p><i>Internal ERP (private)</i></p>
+<p><img alt="HIG System module overview" src="readme-images/hig-system.png" width="700" /></p>
+<p>An internal ERP that brings daily company operations into one system, from incoming orders to delivery and finance. It has 40+ active users, and I am the second-largest contributor.</p>
+<p><b>Features</b></p>
 <ul>
-<li>Second-largest contributor, 40+ active users</li>
-<li>Orders, payments, finance, delivery, and stock</li>
+<li>Orders, payment approvals, and shipment permits</li>
+<li>General ledger, profit and loss, and bank ledger</li>
+<li>Stock management and real-time delivery tracking</li>
+<li>Meta Ads dashboard with sales attribution</li>
+<li>Data correction with tickets, approvals, and audit logs</li>
 </ul>
 <p><img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" />
 <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
@@ -164,9 +192,13 @@ Most of the source code is private, but you can visit the live websites below.
 <td width="1000">
 <h3>Abbas Dev</h3>
 <p><i>Portfolio website and CMS</i></p>
+<p>My personal website, where I share my work and articles. All content is managed through a CMS that I built myself.</p>
+<p><b>Features</b></p>
 <ul>
-<li>Blog, admin CMS, and visitor analytics</li>
-<li>Streaming AI chatbot with automatic model fallback</li>
+<li>Blog with RSS feed and structured data for SEO</li>
+<li>Admin CMS</li>
+<li>Visitor analytics</li>
+<li>Streaming AI chatbot that switches models when one fails</li>
 </ul>
 <p><img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -212,12 +244,13 @@ Most of the source code is private, but you can visit the live websites below.
 <summary><b>Currently Working With</b></summary>
 <br/>
 
-* **Frontend:** React.js, Next.js, TypeScript, Tailwind CSS
-* **Backend:** Node.js, NestJS, Express.js
+* **Frontend:** React.js, Next.js, Vue 3, TypeScript, Tailwind CSS
+* **Backend:** Node.js, NestJS, Express.js, Go (Gin)
 * **API:** REST API, HTTP, JWT, Swagger / OpenAPI
-* **Database:** PostgreSQL, MySQL
+* **Database:** PostgreSQL, MySQL, Redis
 * **ORM:** Prisma
 * **State Management:** Zustand, TanStack Query
+* **Testing:** Jest, Vitest, Playwright
 * **DevOps:** Docker, CI/CD
 * **Tools:** Git, GitHub, Postman, Figma
 
@@ -309,10 +342,10 @@ I enjoy working with modern software engineering practices, including:
 </details>
 
 <details>
-<summary><b>2026 Goals</b></summary>
+<summary><b>2027 Goals</b></summary>
 <br/>
 
-* Become a **Senior Fullstack Developer**
+* Launch **Koto** with real users
 * Master **Software Architecture**
 * Master **System Design**
 * Build Production-Ready SaaS Products
